@@ -1,3 +1,9 @@
 tensorflow
 numpy
-matplotlib
+pillow
+streamlit
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+scikit-learn
